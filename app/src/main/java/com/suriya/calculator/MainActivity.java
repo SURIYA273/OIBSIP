@@ -1,6 +1,4 @@
 package com.suriya.calculator;
-// Task 3 Completed!
-
 
 import android.os.Bundle;
 import android.view.View;
